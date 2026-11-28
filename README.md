@@ -173,6 +173,8 @@ let z be x + y
 
 ## Web Playground
 
+**Live demo:** https://swati89923.github.io/Speek-interpreter-project/
+
 A React playground lives in [`web/`](web). It runs entirely in the browser using a
 JavaScript port of the tokenizer, parser and interpreter, and it shows the output,
 the token list, the syntax tree and the variables after every run.
