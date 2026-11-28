@@ -171,6 +171,37 @@ let z be x + y
 
 ---
 
+## Web Playground
+
+A React playground lives in [`web/`](web). It runs entirely in the browser using a
+JavaScript port of the tokenizer, parser and interpreter, and it shows the output,
+the token list, the syntax tree and the variables after every run.
+
+```
+cd web
+npm install
+npm run dev     # start the playground
+npm test        # interpreter tests
+npm run build   # production build
+```
+
+Source layout:
+
+```
+web/src/
+├── interpreter/   # JS port of the Java tokenizer, parser and evaluator
+├── components/    # Header, CodeEditor, InspectorTabs, TokenTable, AstView, ...
+├── data/          # example programs
+├── hooks/         # useTheme
+└── styles/        # design tokens and app styles
+```
+
+Differences from the Java version: an unterminated string at the end of the file is
+reported as an error, and output is capped at 10,000 lines so a runaway loop cannot
+freeze the tab.
+
+---
+
 ## How to Run
 
 ### 1. Clone the repository
